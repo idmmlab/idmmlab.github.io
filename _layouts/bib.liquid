@@ -1,7 +1,13 @@
 ---
 ---
+{% assign has_publication_thumbnail = false %}
+{% if site.enable_publication_thumbnails %}
+  {% if site.data.publication_figures[entry.key] or entry.preview != blank or entry.abbr != blank %}
+    {% assign has_publication_thumbnail = true %}
+  {% endif %}
+{% endif %}
 <div class="row" id="{{ entry.key }}">
-  {% if site.enable_publication_thumbnails %}
+  {% if has_publication_thumbnail %}
     <div class="{% if site.data.publication_figures[entry.key] %}publication-figure-column{% else %}col col-sm-2{% endif %} abbr">
       {%- if entry.abbr and site.data.publication_figures[entry.key] == null -%}
         {%- if site.data.venues[entry.abbr] -%}
@@ -49,7 +55,7 @@
 
   <!-- Publication details -->
   <div
-    class="{% if site.enable_publication_thumbnails and site.data.publication_figures[entry.key] %}publication-details-column{% elsif site.enable_publication_thumbnails %}col-sm-8{% else %}col-sm-10{% endif %}"
+    class="{% if has_publication_thumbnail and site.data.publication_figures[entry.key] %}publication-details-column{% elsif has_publication_thumbnail %}col-sm-8{% else %}col-sm-12{% endif %}"
   >
     <!-- Title -->
     <div class="title">{{ entry.title }}</div>
@@ -391,7 +397,7 @@
       <div class="bibtex hidden">
         {% highlight bibtex %}
         {{- entry.bibtex | hideCustomBibtex -}}
-      {% endhighlight %}
+        {% endhighlight %}
       </div>
     {% endif %}
 
