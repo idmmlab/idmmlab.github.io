@@ -2,7 +2,7 @@
 layout: page
 permalink: /team/
 title: Team
-description: Members of the IDMM Lab (지능형 소재 및 제조 설계 연구실).
+description: Members of the IDMM Lab.
 nav: true
 nav_order: 2
 ---
@@ -92,10 +92,9 @@ nav_order: 2
         %}
       </div>
       <div class="member-body">
-        <h3 class="member-name">김성준</h3>
-        <div class="member-name-en">Kim Seong-Jun</div>
+        <h3 class="member-name">Kim Seong-Jun</h3>
         <p class="member-focus">Generative AI for design optimization</p>
-        <button type="button" class="member-publications-toggle" data-toggle="collapse" data-target="#publications-kim-seongjun" aria-expanded="false" aria-controls="publications-kim-seongjun" aria-label="김성준 Publications">Publications</button>
+        <button type="button" class="member-publications-toggle" data-toggle="collapse" data-target="#publications-kim-seongjun" aria-expanded="false" aria-controls="publications-kim-seongjun" aria-label="Publications by Kim Seong-Jun">Publications</button>
         <div class="collapse member-publications" id="publications-kim-seongjun">
         </div>
       </div>
@@ -112,10 +111,9 @@ nav_order: 2
         %}
       </div>
       <div class="member-body">
-        <h3 class="member-name">이경관</h3>
-        <div class="member-name-en">Lee Kyeong-Kwan</div>
+        <h3 class="member-name">Lee Kyeong-Kwan</h3>
         <p class="member-focus">Predictive AI for materials design</p>
-        <button type="button" class="member-publications-toggle" data-toggle="collapse" data-target="#publications-lee-kyeongkwan" aria-expanded="false" aria-controls="publications-lee-kyeongkwan" aria-label="이경관 Publications">Publications</button>
+        <button type="button" class="member-publications-toggle" data-toggle="collapse" data-target="#publications-lee-kyeongkwan" aria-expanded="false" aria-controls="publications-lee-kyeongkwan" aria-label="Publications by Lee Kyeong-Kwan">Publications</button>
         <div class="collapse member-publications" id="publications-lee-kyeongkwan">
         </div>
       </div>
@@ -132,10 +130,9 @@ nav_order: 2
         %}
       </div>
       <div class="member-body">
-        <h3 class="member-name">김태호</h3>
-        <div class="member-name-en">Kim Tae-Ho</div>
+        <h3 class="member-name">Kim Tae-Ho</h3>
         <p class="member-focus">Physics-guided AI for additive manufacturing</p>
-        <button type="button" class="member-publications-toggle" data-toggle="collapse" data-target="#publications-kim-taeho" aria-expanded="false" aria-controls="publications-kim-taeho" aria-label="김태호 Publications">Publications</button>
+        <button type="button" class="member-publications-toggle" data-toggle="collapse" data-target="#publications-kim-taeho" aria-expanded="false" aria-controls="publications-kim-taeho" aria-label="Publications by Kim Tae-Ho">Publications</button>
         <div class="collapse member-publications" id="publications-kim-taeho">
         </div>
       </div>
@@ -147,14 +144,14 @@ nav_order: 2
           loading="lazy"
           path="assets/img/members/lee_wooseung.png"
           sizes="168px"
-          alt="이우승"
+          alt="Lee Wooseung"
           cache_bust=true
         %}
       </div>
       <div class="member-body">
-        <h3 class="member-name">이우승</h3>
+        <h3 class="member-name">Lee Wooseung</h3>
         <p class="member-focus">Generative AI and differentiable modeling</p>
-        <button type="button" class="member-publications-toggle" data-toggle="collapse" data-target="#publications-lee-wooseung" aria-expanded="false" aria-controls="publications-lee-wooseung" aria-label="이우승 Publications">Publications</button>
+        <button type="button" class="member-publications-toggle" data-toggle="collapse" data-target="#publications-lee-wooseung" aria-expanded="false" aria-controls="publications-lee-wooseung" aria-label="Publications by Lee Wooseung">Publications</button>
         <div class="collapse member-publications" id="publications-lee-wooseung">
         </div>
       </div>

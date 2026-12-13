@@ -1,24 +1,23 @@
 # LAB_CONTENT.md
 
-Master content document for the **IDMM Lab** (Intelligent Design for Materials & Manufacturing Lab) website. This file is the single source of truth for lab identity, messaging, menu structure, research thrusts, and the English/Korean copy that appears on each page. All pages under `_pages/` should pull their wording from here. Update this file first, then propagate to the site.
+Master content document for the **IDMM Lab** (Intelligent Design for Materials & Manufacturing Lab) website. This file is the single source of truth for lab identity, messaging, menu structure, research thrusts, and the English copy that appears on each page. All pages under `_pages/` should pull their wording from here. Update this file first, then propagate to the site.
 
 ---
+
+Use English for page text, titles, navigation, member names, image descriptions, and news. Keep the Korean lab name, affiliation, PI name, and research terms in the search metadata in `_config.yml`.
 
 ## 1. Lab Identity
 
 - **Full name (EN):** Intelligent Design for Materials & Manufacturing Lab
-- **Full name (KO):** 지능형 재료·제조 설계 연구실
+- **Korean name for search:** 지능형 소재 및 제조 설계 연구실
 - **Short name / acronym:** IDMM Lab
-- **Affiliation:** School of Mechanical Engineering, Soongsil University (숭실대학교 기계공학과)
+- **Affiliation:** School of Mechanical Engineering, Soongsil University
 - **Principal Investigator:** Kang-Hyun Lee, Assistant Professor
 - **Tagline (EN):** AI-driven design and digital engineering for materials, parts, and advanced manufacturing systems.
-- **Tagline (KO):** 인공지능 기반 설계와 디지털 엔지니어링으로 재료·부품·첨단 제조 시스템을 혁신합니다.
 
 ## 2. Mission
 
 **EN.** We develop computational methods that connect _generative AI_, _multiphysics modeling_, and _digital engineering_ to design materials, parts, and manufacturing processes that are difficult — or impossible — to design by hand. Our goal is to shorten the loop between scientific understanding and engineered hardware, especially for advanced manufacturing systems where geometry, process, and material behavior are tightly coupled.
-
-**KO.** 본 연구실은 생성형 AI, 멀티피직스 모델링, 디지털 엔지니어링을 결합하여 사람의 직관만으로는 설계가 어려운 재료·부품·제조 공정을 자동화·최적화하는 계산 방법론을 개발합니다. 형상, 공정, 재료 거동이 강하게 결합된 첨단 제조 시스템에서 과학적 이해와 실제 하드웨어 사이의 사이클을 단축하는 것을 목표로 합니다.
 
 ## 3. Vision
 
@@ -155,17 +154,7 @@ Add `TEACHING` once the PI is teaching regular courses. Add `GALLERY` once there
 
 Send the above to the lab email listed at the bottom of the Join Us page.
 
-**KO.** 본 연구실은 인공지능 기반 설계, 멀티피직스 시뮬레이션, 첨단 제조에 관심 있는 **석·박사 대학원생**과 **학부 연구생**을 모집하고 있습니다. 세 분야 모두에 능숙할 필요는 없습니다 — (a) 머신러닝/과학적 계산, (b) 역학/재료, (c) 제조/CAD/시뮬레이션 중 **한 분야**에 단단한 기초가 있다면 충분히 합류할 수 있습니다.
-
-**우리가 보는 것.** 제조 뒤에 있는 물리에 대한 호기심, 실제로 코드를 쓰는 데 익숙해지려는 의지, 그리고 처음에 잘 안 되는 시뮬레이션·모델을 끝까지 디버깅할 수 있는 끈기입니다. 연구 경험은 도움이 되지만 필수는 아닙니다.
-
-**보내주실 자료.**
-
-1. 짧은 CV (1~2 페이지면 충분합니다).
-2. 어떤 주제를 왜 하고 싶은지 짧은 단락 (몇 문장이면 충분합니다).
-3. _(선택)_ 보여주고 싶은 이전 프로젝트, 논문, 또는 코드 링크/PDF.
-
-위 자료를 Join Us 페이지 하단에 안내된 연구실 이메일로 보내주시면 됩니다.
+Inquiries in both English and Korean are welcome.
 
 ## 11. PI Bio (used on People page)
 
@@ -174,9 +163,7 @@ Assistant Professor, School of Mechanical Engineering, Soongsil University
 
 Prior to joining Soongsil University, Dr. Lee was a Postdoctoral Associate in the Department of Mechanical Engineering at MIT, where he worked on a DARPA project applying generative AI to the design and manufacturing of reusable rocket components. He received his Ph.D. and M.S. in Aerospace Engineering from Seoul National University, with a dissertation on multiphysics and multiscale simulation of metal additive manufacturing. His current research interests are generative design, multiphysics simulation, and digital engineering for advanced manufacturing.
 
-## 12. 최종 추천 메인 페이지 문안 (Home)
-
-### English (primary)
+## 12. Home page copy
 
 > **Intelligent Design for Materials & Manufacturing Lab**
 > _AI-driven design and digital engineering for materials, parts, and advanced manufacturing systems._
@@ -187,10 +174,6 @@ Prior to joining Soongsil University, Dr. Lee was a Postdoctoral Associate in th
 >
 > We are a new lab and we are recruiting. If you are a student interested in working at the intersection of AI, physics, and manufacturing, please see the **Join Us** page.
 
-### Korean (short subtitle / footer)
-
-> 숭실대학교 기계공학과 IDMM 연구실은 생성형 AI, 멀티피직스 모델링, 디지털 엔지니어링을 결합하여 재료·부품·첨단 제조 시스템을 설계하는 계산 방법론을 연구합니다. 새로 시작하는 연구실로, 함께할 학생을 모집하고 있습니다.
-
 ---
 
-_Last updated: 2026-04-26._
+_Last updated: 2026-12-14._

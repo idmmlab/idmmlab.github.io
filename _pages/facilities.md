@@ -7,8 +7,6 @@ nav: true
 nav_order: 4
 ---
 
-<p lang="ko">연구실이 직접 운영하는 컴퓨팅 자원으로 다물리 시뮬레이션, 대규모 데이터셋 생성, 생성형 AI 및 대리모델 학습을 수행합니다.</p>
-
 {% assign gpu_count = 0 %}
 {% assign total_vram_gb = 0 %}
 {% for gpu in site.data.compute_gpus %}

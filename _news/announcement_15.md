@@ -17,9 +17,5 @@ presented our work on **generative AI–based microstructure
 reconstruction and design**. Also reconnected with postdoctoral advisor
 **Prof. Faez Ahmed (MIT)** and got together with members and alumni of
 the **DeCoDE Lab**.
-&middot; 2026년 8월 23–26일 미국 휴스턴에서 열린 **ASME IDETC-CIE
-2026**에 참가하여 **생성형 AI 기반 미세조직 복원 및 설계** 연구를 발표.
-박사후연구원 지도교수인 **Faez Ahmed 교수(MIT)** 및 **DeCoDE Lab**
-구성원·동문들과 재회.
 
 [Full post on LinkedIn](https://www.linkedin.com/posts/kang-hyun-lee-125b17206_im-back-from-the-asme-the-american-society-ugcPost-7499510867286360064-0jD1)

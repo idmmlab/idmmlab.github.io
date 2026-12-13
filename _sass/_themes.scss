@@ -547,13 +547,6 @@ body.layout-about .post,
   line-height: 1.3;
 }
 
-.member-name-en {
-  margin-top: 0.1rem;
-  font-size: 0.95rem;
-  letter-spacing: 0.04em;
-  color: var(--global-text-color-light);
-}
-
 // Short accent rule separating identity from research focus. Hidden when a
 // member has no focus line yet, so the card doesn't end on a stray mark.
 .member-focus {
